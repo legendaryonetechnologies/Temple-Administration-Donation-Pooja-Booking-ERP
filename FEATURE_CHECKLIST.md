@@ -1,0 +1,31 @@
+# FEATURE_CHECKLIST.md — LEO Temple ERP
+
+- [x] Project workspace inspection & initialization
+- [x] Vercel SPA configuration (`vercel.json`) & `.gitignore`
+- [x] Dexie.js IndexedDB schema & deterministic Tamil Nadu demo seed
+- [x] Application shell, sidebar navigation, header, EN/TA i18n, Light/Dark theme
+- [x] Legendary One branding & gradient developer credit
+- [x] Role switching & demo permissions guard
+- [x] Ctrl+K Global Search
+- [x] Notification centre
+- [x] Workspace: Dashboard, Today's Operations, My Workspace, Master Calendar, Notifications
+- [x] Temple Admin: Profiles, Shrines & Deities, Timings, Daily Rituals, Religious Service Catalogue, Committee
+- [x] Devotee Management: Directory, Groups, Family Profiles, Visit History, Communication
+- [x] Pooja & Darshan: All Bookings, Pooja, Archana, Abhishekam, Special Seva, Darshan, Calendar, Counter, Cancellations & Refunds
+- [x] Donations: All Donations, Receipts (PDF/Print/QR), Hundial Collections, Ubayam, Sponsorships, In-Kind, Campaigns
+- [x] Festivals & Events: Festivals, Religious Events, Calendar, Processions, Sponsorships, Expenses
+- [x] Annadanam & Prasadam: Schedule, Sponsorships, Kitchen Ops, Meal Distribution, Prasadam Catalogue, Production, Distribution
+- [x] Temple Shop: Products, POS, Sales History, Counter Management, Sales Returns
+- [x] Facility Management: Accommodation, Room Reservations, Marriage Hall, Mandapam, Maintenance
+- [x] Inventory & Procurement: Items, Pooja Materials, Kitchen Inventory, Stores, Stock Movements, PR, PO, Vendors, Stock Reports
+- [x] Temple Assets: Assets, Jewellery Register, Valuables, Verification, Maintenance, Properties, Rental Agreements, Collections
+- [x] HR: Priests, Duty Schedule, Employees, Attendance, Leave, Payroll, Volunteers, Tasks
+- [x] Finance: Income, Expenses, Funds, Budgets, Cash Book, Bank Book, Journal Entries, Bank Reconciliation, Financial Statements
+- [x] Administration: Documents (IndexedDB blob storage), Compliance, Committee Meetings, Activity History, Recycle Bin
+- [x] Analytics & Reports with PDF/Excel/CSV export
+- [x] Simulated Devotee Portal
+- [x] Settings, Backup/Restore (JSON + ZIP), Storage Usage, Reset Demo Data, Help & About
+- [x] Vitest unit & integration tests (11 / 11 passing)
+- [x] TypeScript strict check (0 errors) & ESLint (0 errors)
+- [x] Production Vite build verified
+- [ ] Playwright E2E browser execution & screenshots (spec created at `e2e/app.spec.ts`)

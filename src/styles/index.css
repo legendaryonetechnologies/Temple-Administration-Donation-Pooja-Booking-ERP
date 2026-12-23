@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 30% 96%;
+    --foreground: 25 24% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 25 24% 15%;
+    --primary: 353 52% 29%;
+    --primary-foreground: 43 44% 96%;
+    --secondary: 39 55% 47%;
+    --secondary-foreground: 43 44% 98%;
+    --muted: 37 26% 91%;
+    --muted-foreground: 26 11% 41%;
+    --accent: 43 44% 94%;
+    --accent-foreground: 353 52% 29%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 37 27% 86%;
+    --input: 37 27% 86%;
+    --ring: 353 52% 29%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 24 11% 9%;
+    --foreground: 35 38% 92%;
+    --card: 23 11% 13%;
+    --card-foreground: 35 38% 92%;
+    --primary: 39 55% 53%;
+    --primary-foreground: 24 11% 9%;
+    --secondary: 353 45% 38%;
+    --secondary-foreground: 35 38% 95%;
+    --muted: 24 15% 17%;
+    --muted-foreground: 30 16% 66%;
+    --accent: 24 17% 20%;
+    --accent-foreground: 39 55% 62%;
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 26 15% 22%;
+    --input: 26 15% 22%;
+    --ring: 39 55% 53%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-heading;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.legendary-gradient-text {
+  background: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(116, 103, 93, 0.35);
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(184, 169, 154, 0.28);
+}
+
+/* Print utilities for receipts & reports */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-card {
+    box-shadow: none !important;
+    border: 1px solid #d4d4d4 !important;
+  }
+}
