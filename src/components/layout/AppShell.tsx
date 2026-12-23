@@ -157,7 +157,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                       <NavLink
                         key={item.path}
                         to={item.path}
-                        end={item.path === '/'}
+                        end
                         onClick={() => isMobile && setMobileSidebarOpen(false)}
                         title={sidebarCollapsed && !isMobile ? translate(language, item.key) : undefined}
                         className={({ isActive }) =>
